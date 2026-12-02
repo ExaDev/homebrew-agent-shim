@@ -2,30 +2,30 @@
 class AgentShim < Formula
   desc "Profile manager and launcher for Claude Code with per-directory sharing rules"
   homepage "https://github.com/ExaDev/agent-shim"
-  version "14.19.2"
+  version "14.20.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ExaDev/agent-shim/releases/download/v14.19.2/agent-shim-macos-arm64"
-      sha256 "470da4251b4cc2fce198988825457d40f7454fdeade7c5568c317365ecb6e88e"
+      url "https://github.com/ExaDev/agent-shim/releases/download/v14.20.0/agent-shim-macos-arm64"
+      sha256 "0c717d7cb1c7ea9b28c9d9d04278368c43e5672612c29e7ad0b46ce544466d28"
     end
     on_intel do
       # The SEA binary segfaults on every invocation on real x64 macOS hardware -- a known, unfixed upstream Node bug (see docs/release-process.md's "Build (Node SEA)" section for the full writeup and citations). Installs via npm + a Homebrew-managed Node instead, same code this project already publishes and verifies on the npm channel, on every other platform.
-      url "https://registry.npmjs.org/agent-shim/-/agent-shim-14.19.2.tgz"
-      sha256 "a5b12a68eecb3c95a88802f9cff9189369a0f17ad35950efc1a77da984671572"
+      url "https://registry.npmjs.org/agent-shim/-/agent-shim-14.20.0.tgz"
+      sha256 "e1f546a54355fc02efd2fb2312faf472b7ca4e35a770aedf55743c3d529d568e"
       depends_on "node"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ExaDev/agent-shim/releases/download/v14.19.2/agent-shim-linux-arm64"
-      sha256 "c8f4663cde6e178a4251044d6ec3b20484c0dacae5ccbff17c8409a261bb5077"
+      url "https://github.com/ExaDev/agent-shim/releases/download/v14.20.0/agent-shim-linux-arm64"
+      sha256 "aa042f528b31bb49746b3829c4b1d324d497cad37107108223fef27b781907cf"
     end
     on_intel do
-      url "https://github.com/ExaDev/agent-shim/releases/download/v14.19.2/agent-shim-linux-x64"
-      sha256 "7c6d3391f923ebfbdf2937a1008fed8d5f56cdfceb7cc0c473f85dd45925ca0d"
+      url "https://github.com/ExaDev/agent-shim/releases/download/v14.20.0/agent-shim-linux-x64"
+      sha256 "e38170c1baeb76acbc95c28c75e7d81b33348bfba6a5f9c62a2b2a9910fb1b5b"
     end
   end
 
